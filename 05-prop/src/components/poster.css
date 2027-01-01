@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+.profile {
+    width: 300px;
+    padding-bottom: 5px;
+
+    overflow: hidden;
+    background-color: black;
+    border-radius: 1rem;
+    corner-shape: scoop;
+
+    h1,
+    p {
+        font-family: "Inter", sans-serif;
+        color: white;
+        text-align: center;
+    }
+
+    p {
+        padding-inline: 5px;
+    }
+
+    img {
+        width: 100%;
+    }
+}
